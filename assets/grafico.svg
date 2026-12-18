@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310">
+<rect width="760" height="310" fill="#0b1220"/>
+<text x="36" y="44" font-family="sans-serif" font-size="24" font-weight="bold" fill="#e8eef8">Tram line guide score</text>
+<text x="36" y="87" font-family="sans-serif" font-size="15" fill="#c7d3e6">University Tram</text>
+<rect x="270" y="70" width="420" height="20" rx="10" fill="#1e293b"/>
+<rect x="270" y="70" width="341" height="20" rx="10" fill="#fb923c"/>
+<text x="700" y="87" font-family="sans-serif" font-size="15" fill="#fb923c">81.2</text>
+<text x="36" y="131" font-family="sans-serif" font-size="15" fill="#c7d3e6">Riverside Light Rail</text>
+<rect x="270" y="114" width="420" height="20" rx="10" fill="#1e293b"/>
+<rect x="270" y="114" width="336" height="20" rx="10" fill="#fb923c"/>
+<text x="700" y="131" font-family="sans-serif" font-size="15" fill="#fb923c">80.1</text>
+<text x="36" y="175" font-family="sans-serif" font-size="15" fill="#c7d3e6">Airport Connector</text>
+<rect x="270" y="158" width="420" height="20" rx="10" fill="#1e293b"/>
+<rect x="270" y="158" width="299" height="20" rx="10" fill="#fb923c"/>
+<text x="700" y="175" font-family="sans-serif" font-size="15" fill="#fb923c">71.2</text>
+<text x="36" y="219" font-family="sans-serif" font-size="15" fill="#c7d3e6">Line 28 Hill Climb</text>
+<rect x="270" y="202" width="420" height="20" rx="10" fill="#1e293b"/>
+<rect x="270" y="202" width="275" height="20" rx="10" fill="#fb923c"/>
+<text x="700" y="219" font-family="sans-serif" font-size="15" fill="#fb923c">65.6</text>
+<text x="36" y="263" font-family="sans-serif" font-size="15" fill="#c7d3e6">Old Town Heritage Loop</text>
+<rect x="270" y="246" width="420" height="20" rx="10" fill="#1e293b"/>
+<rect x="270" y="246" width="252" height="20" rx="10" fill="#fb923c"/>
+<text x="700" y="263" font-family="sans-serif" font-size="15" fill="#fb923c">60.1</text>
+</svg>
