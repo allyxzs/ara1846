@@ -1,0 +1,40 @@
+{
+  "lines": [
+    {
+      "name": "Line 28 Hill Climb",
+      "from": "Baixa Velha",
+      "to": "Mirante Alto",
+      "stops": 24,
+      "headwayMin": 12,
+      "rideMin": 38,
+      "fare": 3.0,
+      "heritage": true,
+      "first": "06:00",
+      "last": "22:30"
+    },
+    {
+      "name": "Riverside Light Rail",
+      "from": "Porto Alto",
+      "to": "Parque Sul",
+      "stops": 14,
+      "headwayMin": 6,
+      "rideMin": 24,
+      "fare": 1.8,
+      "heritage": false,
+      "first": "05:30",
+      "last": "00:15"
+    },
+    {
+      "name": "University Tram",
+      "from": "Centro",
+      "to": "Campus Norte",
+      "stops": 11,
+      "headwayMin": 8,
+      "rideMin": 19,
+      "fare": 1.5,
+      "heritage": false,
+      "first": "05:45",
+      "last": "23:45"
+    }
+  ]
+}
